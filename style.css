@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(220, 239, 245);
+}
+
+span {
+    color: rgb(5, 191, 247);
+}
+
+p {
+    color: rgb(0, 85, 255);
+}
+
+h1 {
+    color: rgb(239, 158, 8);
+}
+
+h2 {
+    color: orange;
+}
